@@ -4,6 +4,10 @@
   "description": "QUACK experimental AI runtime with capability-governed execution.",
   "type": "module",
   "license": "MIT",
+  "author": "mahatosumit",
+  "contributors": [
+    "mahatosumit"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mahatosumit/QUACK.git"
